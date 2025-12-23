@@ -18,6 +18,7 @@ export default function RecipeData() {
     formData.append("recipeImage", data.recipeImage[0]);
 
     console.log(formData);
+    // 111
   };
   const onSubmit = async (data) => {
     const recipeData = appendToFormData(data);
@@ -153,7 +154,7 @@ export default function RecipeData() {
               min: { value: 1, message: "Price must be greater than 0" },
             })}
           />
-        
+
           {errors.price && (
             <small className="text-danger">{errors.price.message}</small>
           )}
