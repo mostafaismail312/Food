@@ -1,0 +1,11 @@
+.authContainer {
+  background-image: url(../../../assets/images/ella-olsson-C1Q3qOTlegg-unsplash\ 1.png);
+  background-size: cover;
+}
+.overlay {
+  background: linear-gradient(
+    45deg,
+    rgba(47, 140, 96, 0.4),
+    rgba(0, 0, 0, 0.99)
+  );
+}

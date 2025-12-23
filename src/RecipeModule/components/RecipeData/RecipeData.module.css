@@ -1,0 +1,43 @@
+.wrapper {
+  position: relative;
+}
+
+.fileInput {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.uploadBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0;
+  width: 100%;
+  padding: 10px 0;
+
+  border: 2px dashed #4caf50;
+  border-radius: 8px;
+  background-color: #f3fff5;
+
+  cursor: pointer;
+  text-align: center;
+}
+
+.icon {
+  font-size: 24px;
+  color: #4caf50;
+}
+
+.text {
+  font-size: 14px;
+}
+
+.highlight {
+  color: #4caf50;
+  font-weight: 600;
+}
